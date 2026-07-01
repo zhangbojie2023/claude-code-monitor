@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- 红灯光晕 -->
+    <radialGradient id="redGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF6B6B"/>
+      <stop offset="60%" stop-color="#FF453A"/>
+      <stop offset="100%" stop-color="#C1121F"/>
+    </radialGradient>
+    <!-- 黄灯光晕 -->
+    <radialGradient id="yellowGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFD60A"/>
+      <stop offset="60%" stop-color="#FFCC00"/>
+      <stop offset="100%" stop-color="#B8860B"/>
+    </radialGradient>
+    <!-- 绿灯光晕 -->
+    <radialGradient id="greenGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4ADE80"/>
+      <stop offset="60%" stop-color="#30D158"/>
+      <stop offset="100%" stop-color="#1B7A3E"/>
+    </radialGradient>
+    <!-- 灯外圈金属环 -->
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3A3A3C"/>
+      <stop offset="50%" stop-color="#2C2C2E"/>
+      <stop offset="100%" stop-color="#1C1C1E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 金属外壳（透明背景，仅灯柱） -->
+  <rect x="156" y="80" width="200" height="352" rx="40" ry="40"
+        fill="none" stroke="url(#ringGrad)" stroke-width="8"/>
+  <rect x="164" y="88" width="184" height="336" rx="32" ry="32"
+        fill="#1C1C1E" opacity="0.8"/>
+
+  <!-- 红灯 -->
+  <circle cx="256" cy="150" r="52" fill="#2C2C2E"/>
+  <circle cx="256" cy="150" r="44" fill="url(#redGlow)"/>
+  <circle cx="256" cy="150" r="44" fill="none" stroke="#3A3A3C" stroke-width="3"/>
+  <!-- 红灯高光 -->
+  <ellipse cx="244" cy="138" rx="14" ry="10" fill="#FFFFFF" opacity="0.25"/>
+
+  <!-- 黄灯 -->
+  <circle cx="256" cy="256" r="52" fill="#2C2C2E"/>
+  <circle cx="256" cy="256" r="44" fill="url(#yellowGlow)"/>
+  <circle cx="256" cy="256" r="44" fill="none" stroke="#3A3A3C" stroke-width="3"/>
+  <!-- 黄灯高光 -->
+  <ellipse cx="244" cy="244" rx="14" ry="10" fill="#FFFFFF" opacity="0.3"/>
+
+  <!-- 绿灯（最亮，表示运行中）-->
+  <circle cx="256" cy="362" r="52" fill="#2C2C2E"/>
+  <circle cx="256" cy="362" r="44" fill="url(#greenGlow)"/>
+  <circle cx="256" cy="362" r="44" fill="none" stroke="#3A3A3C" stroke-width="3"/>
+  <!-- 绿灯高光 -->
+  <ellipse cx="244" cy="350" rx="14" ry="10" fill="#FFFFFF" opacity="0.3"/>
+  <!-- 绿灯外发光（呼吸效果暗示）-->
+  <circle cx="256" cy="362" r="52" fill="none" stroke="#30D158" stroke-width="2" opacity="0.3"/>
+</svg>
+
